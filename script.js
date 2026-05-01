@@ -19,11 +19,11 @@ document.querySelectorAll('.nav-menu a').forEach(link => {
 window.addEventListener('scroll', () => {
     const navbar = document.querySelector('.navbar');
     if (window.scrollY > 100) {
-        navbar.style.background = 'rgba(15, 23, 42, 0.98)';
-        navbar.style.boxShadow = '0 5px 30px rgba(59, 130, 246, 0.3)';
+        navbar.style.background = 'rgba(255, 255, 255, 0.98)';
+        navbar.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.1)';
     } else {
-        navbar.style.background = 'rgba(15, 23, 42, 0.95)';
-        navbar.style.boxShadow = '0 2px 20px rgba(59, 130, 246, 0.2)';
+        navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+        navbar.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.1)';
     }
 });
 
@@ -167,7 +167,7 @@ scrollTopBtn.style.cssText = `
     right: 30px;
     width: 50px;
     height: 50px;
-    background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+    background: var(--accent-pink);
     color: white;
     border: none;
     border-radius: 50%;
@@ -178,7 +178,7 @@ scrollTopBtn.style.cssText = `
     font-size: 1.2rem;
     z-index: 999;
     transition: all 0.3s;
-    box-shadow: 0 5px 20px rgba(59, 130, 246, 0.4);
+    box-shadow: 0 5px 20px rgba(255, 0, 128, 0.4);
 `;
 
 document.body.appendChild(scrollTopBtn);
