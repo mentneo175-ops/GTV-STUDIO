@@ -1,0 +1,66 @@
+========================================
+HOW TO UPLOAD TO GITHUB REPOSITORY
+========================================
+
+Repository: https://github.com/mentneo175-ops/GTV-STUDIO.git
+
+STEP-BY-STEP INSTRUCTIONS:
+========================================
+
+1. Open your web browser and go to:
+   https://github.com/mentneo175-ops/GTV-STUDIO
+
+2. Make sure you're logged into your GitHub account (mentneo175-ops)
+
+3. Click the "Add file" button (top right area)
+
+4. Select "Upload files"
+
+5. Drag and drop ALL these files from your folder:
+   ✓ index.html
+   ✓ style.css
+   ✓ script.js
+   ✓ README.md
+   ✓ 1000277052.jpg
+   ✓ 1000277053.jpg
+   ✓ download.jpg
+   ✓ download (1).jpg
+   ✓ download (2).jpg
+
+6. Add a commit message like:
+   "Initial commit - GTV Studio website"
+
+7. Click "Commit changes" button
+
+8. Done! Your website is now on GitHub
+
+========================================
+TO VIEW YOUR WEBSITE LIVE (GitHub Pages):
+========================================
+
+1. Go to your repository settings:
+   https://github.com/mentneo175-ops/GTV-STUDIO/settings
+
+2. Scroll down to "Pages" section (left sidebar)
+
+3. Under "Source", select "main" branch
+
+4. Click "Save"
+
+5. Wait 1-2 minutes
+
+6. Your website will be live at:
+   https://mentneo175-ops.github.io/GTV-STUDIO/
+
+========================================
+ALTERNATIVE: INSTALL GIT (For Future)
+========================================
+
+If you want to use Git commands in the future:
+
+1. Download Git from: https://git-scm.com/download/win
+2. Install with default settings
+3. Restart your terminal
+4. Then you can use git commands
+
+========================================
